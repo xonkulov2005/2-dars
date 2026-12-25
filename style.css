@@ -335,3 +335,243 @@ a:active {
   font-size: 14px;
   line-height: 24px;
 }
+
+/*Responsive*/
+img {
+  max-width: 100%;
+}
+
+@media (max-width: 1365px) {
+  .header {
+    padding: 48px 40px 100px;
+    background-size: auto 560px;
+    background-position: right -120px top;
+  }
+  .header-container {
+    margin-top: 100px;
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+    padding-bottom: 0;
+  }
+  .container {
+    padding: 0 40px;
+  }
+
+  .second-continer,
+  .third-container {
+    display: block;
+    height: auto;
+    padding: 80px 0;
+  }
+  .second-continer .container,
+  .third-container .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: center;
+  }
+  .fixedImg,
+  .secondFixedImg {
+    position: static;
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    aspect-ratio: 13 / 18;
+    justify-self: center;
+  }
+  .inner-container,
+  .third-inner-container {
+    width: auto;
+    height: auto;
+    margin: 0;
+  }
+  .third-inner-container {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .secondFixedImg {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .linesImg {
+    display: none;
+  }
+  .back-box,
+  .inner-back-box {
+    width: 60%;
+    top: auto;
+    bottom: 0;
+  }
+
+  .menu {
+    padding: 100px 0;
+  }
+  .menu-intro {
+    margin-right: 48px;
+  }
+  .menu-item {
+    justify-content: flex-start;
+  }
+  .menu-image {
+    flex-shrink: 0;
+    margin-right: 32px;
+  }
+
+  .small-box {
+    left: 0;
+    width: 50%;
+  }
+  .last-container {
+    max-height: none;
+    overflow: visible;
+    gap: 48px;
+    align-items: center;
+  }
+  .last-container img {
+    width: 100%;
+    max-width: 540px;
+    height: auto;
+    aspect-ratio: 9 / 10;
+    margin-top: 0;
+  }
+  .last-inner-container {
+    padding-left: 0;
+  }
+  .last-img {
+    display: none;
+  }
+
+  .first-section,
+  .second-section {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+  .first-section {
+    gap: 24px;
+  }
+  .location {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 900px) {
+  .header {
+    padding: 372px 24px 64px;
+    text-align: center;
+    background-size: auto 340px;
+    background-position: right top;
+  }
+  .header-container {
+    margin: 40px auto 0;
+    max-width: 520px;
+  }
+  .title {
+    font-size: 44px;
+    line-height: 52px;
+  }
+  .container {
+    padding: 0 24px;
+  }
+
+  .second-continer,
+  .third-container {
+    padding: 64px 0;
+    text-align: center;
+  }
+  .second-continer .container,
+  .third-container .container,
+  .innerContainer,
+  .last-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    justify-items: center;
+  }
+  .third-inner-container,
+  .secondFixedImg {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  .secondFixedImg {
+    order: -1;
+  }
+  .fixedImg,
+  .secondFixedImg {
+    max-width: 420px;
+  }
+  .inner-container,
+  .third-inner-container,
+  .menu-intro,
+  .last-inner-container {
+    max-width: 520px;
+  }
+
+  .menu {
+    padding: 72px 0;
+    text-align: center;
+  }
+  .menu-intro {
+    margin: 0;
+  }
+  .menu-list {
+    margin-top: 0;
+    width: 100%;
+    max-width: 520px;
+    text-align: left;
+  }
+
+  .fifth-container {
+    padding: 64px 0;
+    text-align: center;
+  }
+  .nav {
+    margin-top: 40px;
+  }
+
+  .first-section {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 56px 24px;
+  }
+  .second-section {
+    flex-direction: column;
+    gap: 40px;
+    padding: 56px 24px;
+    text-align: center;
+  }
+  .location {
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    background-size: auto 260px;
+    padding-top: 292px;
+  }
+  .title {
+    font-size: 34px;
+    line-height: 42px;
+  }
+  .header-text br,
+  .inner-text br,
+  .inner-title br {
+    display: none;
+  }
+  .inner-title {
+    font-size: 28px;
+    line-height: 36px;
+  }
+  .menu-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+  .menu-image {
+    margin-right: 0;
+  }
+}
